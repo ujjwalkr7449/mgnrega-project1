@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>MGNREGA District Performance</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-blue-50 p-5">
+  <div class="text-center mb-4">
+    <h1 class="text-2xl font-bold text-blue-700">Our Voice, Our Rights</h1>
+    <p>Select your district to see MGNREGA performance</p>
+  </div>
+
+  <div class="flex justify-center gap-2 mb-4">
+    <select id="district" class="border p-2 rounded">
+      <option value="Lucknow">Lucknow</option>
+      <option value="Varanasi">Varanasi</option>
+    </select>
+    <button onclick="loadData()" class="bg-blue-600 text-white px-3 py-2 rounded">Show Data</button>
+  </div>
+
+  <div class="max-w-3xl mx-auto bg-white shadow p-4 rounded">
+    <canvas id="chart"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
